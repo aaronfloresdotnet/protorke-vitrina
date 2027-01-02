@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protorke: ERP contable web</title>
+<meta name="description" content="Recorrido en video de Protorke, un ERP contable web. El código es privado.">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:#fff;min-height:100vh;
+ background:radial-gradient(1200px 700px at 20% 0%,#2b43c4 0%,#1a2160 62%) #1a2160 no-repeat}
+main{max-width:1100px;margin:0 auto;padding:48px 24px 64px}
+.marca{letter-spacing:.32em;font-weight:700;font-size:15px;color:#f1b434}
+h1{font-size:clamp(30px,5vw,46px);margin:10px 0 12px;line-height:1.1}
+p{font-size:18px;line-height:1.5;color:#dfe4ff;max-width:820px}
+video{display:block;width:100%;height:auto;margin:28px 0 14px;border-radius:14px;background:#0d1238;
+ box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.nota{font-size:15px;color:#c3caf5}
+nav{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 36px}
+a.boton{display:inline-block;padding:11px 20px;border-radius:10px;background:#fff;color:#141a4a;
+ font-weight:600;text-decoration:none;font-size:16px}
+a.boton.claro{background:transparent;color:#fff;border:1.5px solid #8f9bea}
+a.boton:focus-visible,video:focus-visible{outline:3px solid #f1b434;outline-offset:3px}
+hr{border:0;border-top:1px solid #3b469c;margin:8px 0 26px}
+</style>
+</head>
+<body>
+<main>
+<div class="marca">PROTORKE</div>
+<h1>ERP contable web</h1>
+<p>Pólizas, facturas electrónicas, bancos, cierres, estados financieros e impuestos para una empresa
+comercial mexicana. El código es privado; esta vitrina cuenta cómo se hizo.</p>
+
+<video controls preload="metadata" playsinline poster="video/portada.jpg">
+<source src="video/protorke-demo.mp4" type="video/mp4">
+Su navegador no reproduce el video. Puede <a href="video/protorke-demo.mp4">descargarlo</a>.
+</video>
+<p class="nota">1 minuto 46 segundos, con subtítulos. Son diapositivas de las pantallas con datos de
+ejemplo, no una grabación en vivo. La voz es sintética y no lleva música.</p>
+
+<nav>
+<a class="boton" href="https://github.com/aaronfloresdotnet/protorke-vitrina#readme">Descripción y pantallas</a>
+<a class="boton claro"
+ href="https://github.com/aaronfloresdotnet/protorke-vitrina/blob/main/ARQUITECTURA.md">Detalle técnico</a>
+<a class="boton claro"
+ href="https://github.com/aaronfloresdotnet/protorke-vitrina/blob/main/guion-de-video.md">Guion del video</a>
+</nav>
+
+<hr>
+<p lang="en"><strong>English.</strong> Protorke is a custom web accounting ERP for a Mexican trading
+company. The code is private; this showcase explains how it was built. The video above is in Spanish
+with Spanish subtitles: a slideshow of screenshots with sample data and a synthetic voice, with
+no music.</p>
+<nav lang="en">
+<a class="boton" href="https://github.com/aaronfloresdotnet/protorke-vitrina/blob/main/README.en.md">Overview
+ and screenshots</a>
+<a class="boton claro"
+ href="https://github.com/aaronfloresdotnet/protorke-vitrina/blob/main/ARQUITECTURA.en.md">Technical detail</a>
+</nav>
+</main>
+</body>
+</html>
