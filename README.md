@@ -91,7 +91,7 @@ Medidas el 2027-01-01 sobre la rama principal del repositorio privado.
 | Qué | Cifra |
 |---|---|
 | Periodo de trabajo | del 2026-10-27 al 2027-01-01 |
-| Commits en la rama principal | 7,196 |
+| Commits en la rama principal | 7,197 |
 | Proyectos de la solución | 14 (10 de producto y 4 de pruebas) |
 | C# de producto, sin migraciones | 493 archivos, 102,667 líneas |
 | C# de migraciones, casi todo generado | 191 archivos, 207,591 líneas |
